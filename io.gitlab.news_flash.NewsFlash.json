@@ -41,8 +41,8 @@
       "sources": [
         {
           "type": "archive",
-          "url": "https://gitlab.com/api/v4/projects/8320003/packages/generic/newsflash/6.0.2/newsflash-6.0.2.tar.xz",
-          "sha256": "4765a37a2780fdf7737c2d2c730b2d4cfb91f72703c07797c924574f6ef1e7cd"
+          "url": "https://gitlab.com/api/v4/projects/8320003/packages/generic/newsflash/6.1.0/newsflash-6.1.0.tar.xz",
+          "sha256": "9bab58769b731a7d262fef7a6b61c8721882ad6d99e1bf13f7943ccc10fbe59e"
         }
       ]
     }
